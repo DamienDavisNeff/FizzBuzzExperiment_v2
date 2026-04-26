@@ -1,0 +1,23 @@
+{
+    "num":{
+        "fizz":3,
+        "buzz":5
+    },
+    "str":{
+        "fizz":"Fizz",
+        "buzz":"Buzz",
+        "fizzBuzz":"FizzBuzz"
+    },
+    "other":{
+        "zeroOverride":true,
+        "delay":100,
+        "intervalDelay":10,
+        "intervalDelayOverride":true
+    },
+    "_comments":[
+        "zeroOverride determines whether or not 0 should result in FizzBuzz",
+        "delay determines how quickly each letter should be printed (in ms)",
+        "intervalDelay determines how quickly the loop should go (in ms)",
+        "intervalDelayOverride determines if the intervalDelay should be calculated in code rather than manually inputted"
+    ]
+}
